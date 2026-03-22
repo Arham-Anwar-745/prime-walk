@@ -2,106 +2,377 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Prime Walk</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Walk | Premium Footwear Store</title>
+  <meta
+    name="description"
+    content="Prime Walk is a modern footwear brand offering premium comfort, stylish collections, fast delivery, and client-ready shopping experiences."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
 
-  <!-- Navbar -->
-  <header>
-    <h1>Prime Walk</h1>
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Products</a>
-      <a href="#">Cart</a>
-      <a href="#">Contact</a>
+  <header class="site-header reveal">
+    <div class="brand">
+      <span class="brand-mark">PW</span>
+      <div>
+        <h1>Prime Walk</h1>
+        <p>Premium footwear for everyday confidence</p>
+      </div>
+    </div>
+
+    <button
+      type="button"
+      class="menu-toggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="main-nav"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
     </nav>
+
+    <a href="#collections" class="cart-badge" aria-label="Shopping cart">
+      Cart
+      <span class="cart-count">0</span>
+    </a>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <h2>Welcome to My Store</h2>
-    <h4>Pro: Arham</h4>
-    <p>
-      Best products at best prices <br>
-      “Step into comfort, walk in style.” <br>
-      “Prime Walk – where every step feels premium.”
-    </p>
-  </section>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal reveal-left">
+        <p class="eyebrow">Client-ready footwear website</p>
+        <h2>Step into comfort, style, and a store your clients can trust.</h2>
+        <p class="hero-text">
+          Prime Walk delivers premium shoes, polished presentation, fast support,
+          and a shopping experience designed to help your business look more professional.
+        </p>
 
-  <!-- Products -->
-  <section class="products">
+        <div class="hero-actions">
+          <a href="#collections" class="btn btn-primary">Shop Collection</a>
+          <a href="#contact" class="btn btn-secondary">Book a Consultation</a>
+        </div>
 
-    <div class="card">
-      <div class="img-box">
-        <img src="download.jfif" alt="">
+        <div class="hero-highlights">
+          <div>
+            <strong class="stat-number" data-target="500" data-suffix="+">0</strong>
+            <span>Orders delivered</span>
+          </div>
+          <div>
+            <strong class="stat-number" data-target="24" data-suffix="/7">0</strong>
+            <span>Client support</span>
+          </div>
+          <div>
+            <strong class="stat-number" data-target="4.9" data-suffix="/5">0</strong>
+            <span>Customer rating</span>
+          </div>
+        </div>
       </div>
-      <h3>Product 1</h3>
-      <p>$20</p>
-      <button>Add to Cart</button>
-    </div>
 
-    <div class="card">
-      <div class="img-box">
-        <img src="download (1).jfif" alt="">
+      <div class="hero-panel reveal reveal-right">
+        <div class="hero-card">
+          <p class="card-label">Featured Offer</p>
+          <h3>Prime Comfort Launch Pack</h3>
+          <p>
+            Modern footwear styling, comfort-first materials, and a premium look
+            for customers who want quality in every step.
+          </p>
+          <ul>
+            <li>Soft inner comfort lining</li>
+            <li>Durable everyday sole</li>
+            <li>Fast dispatch and easy support</li>
+          </ul>
+        </div>
       </div>
-      <h3>Product 2</h3>
-      <p>$30</p>
-      <button>Add to Cart</button>
-    </div>
+    </section>
 
-    <div class="card">
-      <div class="img-box">
-        <img src="download (2).jfif" alt="">
+    <section class="section trust-strip reveal">
+      <div class="trust-item stagger-item">Premium Material</div>
+      <div class="trust-item stagger-item">Fast Delivery</div>
+      <div class="trust-item stagger-item">Secure Orders</div>
+      <div class="trust-item stagger-item">Custom Support</div>
+    </section>
+
+    <section class="section reveal" id="services">
+      <div class="section-heading reveal reveal-left">
+        <p class="eyebrow">Services</p>
+        <h2>Everything you can offer your clients through Prime Walk</h2>
+        <p>
+          This layout showcases more than products. It helps present your brand as a complete service experience.
+        </p>
       </div>
-      <h3>Product 3</h3>
-      <p>$40</p>
-      <button>Add to Cart</button>
-    </div>
 
-    <div class="card">
-      <div class="img-box">
-        <img src="images (1).jfif" alt="">
+      <div class="service-grid">
+        <article class="service-card stagger-item">
+          <h3>Footwear Collections</h3>
+          <p>Seasonal and everyday shoe ranges for casual, formal, and lifestyle buyers.</p>
+        </article>
+        <article class="service-card stagger-item">
+          <h3>Bulk Client Orders</h3>
+          <p>Simple support for team orders, corporate gifting, and reseller partnerships.</p>
+        </article>
+        <article class="service-card stagger-item">
+          <h3>Brand Consultation</h3>
+          <p>Help clients choose styles, price points, and product mixes that fit their audience.</p>
+        </article>
+        <article class="service-card stagger-item">
+          <h3>Delivery Support</h3>
+          <p>Fast order handling, customer updates, and service after purchase.</p>
+        </article>
       </div>
-      <h3>Product 4</h3>
-      <p>$30</p>
-      <button>Add to Cart</button>
-    </div>
+    </section>
 
-    <div class="card">
-      <div class="img-box">
-        <img src="download (4).jfif" alt="">
+    <section class="section section-alt reveal" id="collections">
+      <div class="section-heading reveal reveal-left">
+        <p class="eyebrow">Featured Products</p>
+        <h2>Popular picks from the Prime Walk collection</h2>
+        <p>
+          Your current product gallery is now styled like a professional storefront with descriptions and clearer pricing.
+        </p>
       </div>
-      <h3>Product 5</h3>
-      <p>$10</p>
-      <button>Add to Cart</button>
-    </div>
 
-    <div class="card">
-      <div class="img-box">
-        <img src="download (5).jfif" alt="">
+      <div class="products">
+        <article class="card stagger-item">
+          <div class="img-box">
+            <img src="assests/download.jfif" alt="Prime Walk urban comfort sneakers">
+          </div>
+          <div class="card-content">
+            <span class="tag">Best Seller</span>
+            <h3>Urban Comfort</h3>
+            <p>Lightweight sneakers designed for all-day movement and clean street style.</p>
+            <div class="card-footer">
+              <strong>$20</strong>
+              <button type="button" class="add-to-cart" data-product="Urban Comfort" data-price="20">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card stagger-item">
+          <div class="img-box">
+            <img src="assests/download (1).jfif" alt="Prime Walk classic leather shoes">
+          </div>
+          <div class="card-content">
+            <span class="tag">Formal</span>
+            <h3>Classic Leather</h3>
+            <p>Refined footwear built for office wear, meetings, and polished daily outfits.</p>
+            <div class="card-footer">
+              <strong>$30</strong>
+              <button type="button" class="add-to-cart" data-product="Classic Leather" data-price="30">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card stagger-item">
+          <div class="img-box">
+            <img src="assests/download (2).jfif" alt="Prime Walk active runner shoes">
+          </div>
+          <div class="card-content">
+            <span class="tag">Sport</span>
+            <h3>Active Runner</h3>
+            <p>Responsive comfort and strong grip for customers who stay on the move.</p>
+            <div class="card-footer">
+              <strong>$40</strong>
+              <button type="button" class="add-to-cart" data-product="Active Runner" data-price="40">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card stagger-item">
+          <div class="img-box">
+            <img src="assests/images (1).jfif" alt="Prime Walk modern casual shoes">
+          </div>
+          <div class="card-content">
+            <span class="tag">New Arrival</span>
+            <h3>Modern Casual</h3>
+            <p>Clean profile, versatile color, and easy pairing for everyday fashion.</p>
+            <div class="card-footer">
+              <strong>$30</strong>
+              <button type="button" class="add-to-cart" data-product="Modern Casual" data-price="30">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card stagger-item">
+          <div class="img-box">
+            <img src="assests/download (4).jfif" alt="Prime Walk slip-on comfort shoes">
+          </div>
+          <div class="card-content">
+            <span class="tag">Easy Wear</span>
+            <h3>Slip-On Ease</h3>
+            <p>Convenient, stylish, and made for quick comfort without losing the premium look.</p>
+            <div class="card-footer">
+              <strong>$10</strong>
+              <button type="button" class="add-to-cart" data-product="Slip-On Ease" data-price="10">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card stagger-item">
+          <div class="img-box">
+            <img src="assests/download (5).jfif" alt="Prime Walk fashion streetwear shoes">
+          </div>
+          <div class="card-content">
+            <span class="tag">Trending</span>
+            <h3>Street Edge</h3>
+            <p>Bold shape and modern appeal for customers who want statement footwear.</p>
+            <div class="card-footer">
+              <strong>$25</strong>
+              <button type="button" class="add-to-cart" data-product="Street Edge" data-price="25">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card stagger-item">
+          <div class="img-box">
+            <img src="assests/images.jfif" alt="Prime Walk lightweight daily sneakers">
+          </div>
+          <div class="card-content">
+            <span class="tag">Budget Pick</span>
+            <h3>Daily Flex</h3>
+            <p>Affordable comfort with a fresh look for students, commuters, and daily wear.</p>
+            <div class="card-footer">
+              <strong>$15</strong>
+              <button type="button" class="add-to-cart" data-product="Daily Flex" data-price="15">Add to Cart</button>
+            </div>
+          </div>
+        </article>
       </div>
-      <h3>Product 6</h3>
-      <p>$25</p>
-      <button>Add to Cart</button>
-    </div>
+    </section>
 
-    <div class="card">
-      <div class="img-box">
-        <img src="images.jfif" alt="">
+    <section class="section showcase reveal">
+      <div class="showcase-copy reveal reveal-left">
+        <p class="eyebrow">Why Clients Choose Us</p>
+        <h2>A stronger presentation builds more trust with buyers.</h2>
+        <p>
+          A professional homepage helps clients understand your value quickly. Prime Walk now highlights products,
+          services, reliability, and brand identity in one polished experience.
+        </p>
       </div>
-      <h3>Product 7</h3>
-      <p>$15</p>
-      <button>Add to Cart</button>
+
+      <div class="showcase-points">
+        <div class="point stagger-item">
+          <h3>Professional Look</h3>
+          <p>Clear sections and better messaging make the brand feel more established.</p>
+        </div>
+        <div class="point stagger-item">
+          <h3>Sales Focused</h3>
+          <p>Calls to action guide visitors toward products, enquiries, and conversions.</p>
+        </div>
+        <div class="point stagger-item">
+          <h3>Mobile Friendly</h3>
+          <p>Responsive layout ensures the site remains clean across phones, tablets, and desktops.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="reviews">
+      <div class="section-heading reveal reveal-left">
+        <p class="eyebrow">Testimonials</p>
+        <h2>Feedback that gives new buyers confidence</h2>
+      </div>
+
+      <div class="review-grid">
+        <article class="review-card stagger-item">
+          <p>
+            "Prime Walk gave our store a premium feel. Customers noticed the quality immediately."
+          </p>
+          <h3>Sarah Khan</h3>
+          <span>Retail Partner</span>
+        </article>
+        <article class="review-card stagger-item">
+          <p>
+            "The product range is stylish, affordable, and easy to present to clients."
+          </p>
+          <h3>Usman Tariq</h3>
+          <span>Wholesale Buyer</span>
+        </article>
+        <article class="review-card stagger-item">
+          <p>
+            "Fast service, good communication, and footwear that feels better than expected."
+          </p>
+          <h3>Hira Malik</h3>
+          <span>Online Customer</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section mini-dashboard reveal">
+      <div class="section-heading reveal reveal-left">
+        <p class="eyebrow">Store Highlights</p>
+        <h2>Small interactive touches that feel more real to your clients</h2>
+        <p>
+          These live stats and cart actions help the page feel closer to a working ecommerce experience.
+        </p>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="dashboard-card stagger-item">
+          <span class="dashboard-label">Items in cart</span>
+          <strong class="dashboard-value cart-summary-count">0</strong>
+          <p>Updates instantly when visitors add products.</p>
+        </article>
+        <article class="dashboard-card stagger-item">
+          <span class="dashboard-label">Estimated total</span>
+          <strong class="dashboard-value cart-summary-total">$0</strong>
+          <p>Shows a running total for a more interactive shopping feel.</p>
+        </article>
+        <article class="dashboard-card stagger-item">
+          <span class="dashboard-label">Client-ready UI</span>
+          <strong class="dashboard-value">100%</strong>
+          <p>Built to look polished on both mobile and desktop screens.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section reveal" id="contact">
+      <div class="contact-copy reveal reveal-left">
+        <p class="eyebrow">Contact Us</p>
+        <h2>Let's build the right footwear offering for your clients.</h2>
+        <p>
+          Reach out for custom orders, product enquiries, partnership discussions, or a more advanced ecommerce setup.
+        </p>
+        <div class="contact-details">
+          <span>Email: arhamanwar@primewalk.com</span>
+          <span>Phone: +92 310 7129707</span>
+          <span>Owner: Arham Anwar</span>
+        </div>
+      </div>
+
+      <form class="contact-form reveal reveal-right" id="contact-form">
+        <input type="text" placeholder="Your Name" aria-label="Your Name">
+        <input type="email" placeholder="Email Address" aria-label="Email Address">
+        <input type="text" placeholder="Business or Brand" aria-label="Business or Brand">
+        <textarea rows="5" placeholder="Tell us what service or products you need" aria-label="Tell us what service or products you need"></textarea>
+        <button type="submit">Send Enquiry</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <div>
+      <h3>Prime Walk</h3>
+      <p>Where every step feels premium.</p>
     </div>
-
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>© 2026 Prime Walk | All Rights Reserved | Arham Anwar</p>
+    <p>&copy; 2026 Prime Walk. All rights reserved. Designed for Arham Anwar.</p>
   </footer>
-
+  <script src="script.js"></script>
 </body>
 </html>
